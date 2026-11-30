@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace EsportApp2._0
+namespace EsportApp2
 {
     public class Jatekos
     {
